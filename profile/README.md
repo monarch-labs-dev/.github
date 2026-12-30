@@ -8,12 +8,35 @@ Monarch Labs is an independent software studio, founded in 2025 and working worl
 
 ### What we do
 
-- **Web development:** web pages, web applications, UX and UI design
-- **Mobile development:** iOS and Android apps, MVPs
-- **Automation and data:** Python scripts, backend and databases
-- **Cybersecurity:** website security checks, code and cloud reviews
-- **Penetration testing:** web apps, mobile apps, AI chatbots
-- **Maintenance:** bug fixing, QA and testing, support
+**Web and design**
+
+- **Web pages:** fast, accessible and ready for search engines
+- **Web applications:** client portals, dashboards, booking systems and internal tools
+- **UX, UI and product design:** clickable prototypes that you test before development starts
+- **Animations:** for websites, apps and store pages
+
+**Mobile**
+
+- **iOS and Android apps:** from design to release in both stores
+- **MVP app development:** the smallest version that already does its main job
+
+**Backend and automation**
+
+- **Backend:** user accounts, server logic and clear access rules
+- **Databases:** set up so everyone sees only the data they should
+- **Python automation:** scripts for reports, files and moving data between systems
+
+**Maintenance**
+
+- **Bug fixing:** also for projects built by someone else
+- **QA and testing:** by hand and with automatic tests
+- **24/7 technical support:** help with urgent problems at any hour
+
+**Security (coming soon)**
+
+- **Reviews:** website, configuration, source code and cloud
+- **Penetration testing:** web apps, mobile apps and AI chatbots
+- **OSINT research:** what anyone can find about your company in public sources
 
 ### Our work
 
