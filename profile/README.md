@@ -40,9 +40,10 @@ Monarch Labs is an independent software studio, founded in 2025 and working worl
 
 ### Our work
 
-| Project | What it is | Status |
-|---|---|---|
-| **Ensō** | A calm habit tracker. | In development |
+| Project | Status |
+|---|---|
+| **Ensō** | In development |
+| **Libra** | In planning |
 
 ### Talk to us
 
