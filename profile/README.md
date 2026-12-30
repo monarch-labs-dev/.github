@@ -19,7 +19,7 @@ Monarch Labs is an independent software studio, founded in 2025 and working worl
 
 | Project | What it is | Status |
 |---|---|---|
-| **Ensō** | A calm habit tracker for iPhone. Every habit is a bubble: press it and give it your time. | In development |
+| **Ensō** | A calm habit tracker. | In development |
 
 ### Sponsors
 
