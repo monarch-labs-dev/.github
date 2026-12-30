@@ -43,7 +43,7 @@ Monarch Labs is an independent software studio, founded in 2025 and working worl
 | Project | Status |
 |---|---|
 | **Ensō** | In development |
-| **Libra** | In planning |
+| **Libra** | In development |
 
 ### Talk to us
 
