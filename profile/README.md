@@ -32,12 +32,6 @@ Monarch Labs is an independent software studio, founded in 2025 and working worl
 - **QA and testing:** by hand and with automatic tests
 - **24/7 technical support:** help with urgent problems at any hour
 
-**Security (coming soon)**
-
-- **Reviews:** website, configuration, source code and cloud
-- **Penetration testing:** web apps, mobile apps and AI chatbots
-- **OSINT research:** what anyone can find about your company in public sources
-
 ### Our work
 
 | Project | Status |
