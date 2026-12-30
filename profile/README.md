@@ -2,7 +2,9 @@
 
 We build where software development meets offensive security, so security is part of your product from day one.
 
-We are an independent technology partner for product teams, business leaders and agencies.
+### What is Monarch Labs?
+
+Monarch Labs is an independent software studio, founded in 2025 and working worldwide. We turn ideas into carefully made digital products, with security built in from the first day. Every project is tailored to the client we make it for.
 
 ### What we do
 
