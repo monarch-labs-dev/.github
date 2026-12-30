@@ -44,10 +44,6 @@ Monarch Labs is an independent software studio, founded in 2025 and working worl
 |---|---|---|
 | **Ensō** | A calm habit tracker. | In development |
 
-### Sponsors
-
-Sponsoring opens here together with our first public project.
-
 ### Talk to us
 
 [monarch-labs.dev](https://monarch-labs.dev) · [contact@monarch-labs.dev](mailto:contact@monarch-labs.dev)
