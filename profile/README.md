@@ -1,4 +1,4 @@
-<img src="https://raw.githubusercontent.com/monarch-labs-dev/.github/main/profile/banner.png" alt="Monarch Labs, independent software studio" width="100%">
+<img src="https://raw.githubusercontent.com/monarch-labs-dev/.github/main/profile/monarch-labs.png" alt="Monarch Labs, independent software studio" width="100%">
 
 We build where software development meets offensive security, so security is part of your product from day one.
 
