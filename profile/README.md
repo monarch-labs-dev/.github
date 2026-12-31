@@ -34,11 +34,11 @@ Monarch Labs is an independent software studio, founded in 2025 and working worl
 
 ### Our work
 
-| Project | Status |
-|---|---|
-| **Monarch Labs** | Published |
-| **Ensō** | In development |
-| **Libra** | In development |
+| Project | Status | Documents |
+|---|---|---|
+| **[Monarch Labs](https://monarch-labs.dev)** | Published | [Privacy policy](https://monarch-labs.dev/privacy) |
+| **[Ensō](https://monarch-labs.dev/showcase/enso)** | In development | [Privacy policy](https://monarch-labs.dev/showcase/enso/privacy) · [Terms of use](https://monarch-labs.dev/showcase/enso/terms) |
+| **[Libra](https://monarch-labs.dev/showcase/libra)** | In development | Before the app opens |
 
 ### Contact us
 
